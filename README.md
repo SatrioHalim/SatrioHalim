@@ -12,7 +12,7 @@
 
 * **[Auréon Le Parfum](https://github.com/SatrioHalim/Aureon-Le-Parfum)** — Modern e-commerce website for a premium men's fragrance brand, built with vanilla JavaScript, HTML, and CSS. Designed with a clean, elegant interface to showcase products and create a refined shopping experience.
 
-* **[DineFlow](https://github.com/SatrioHalim/DineFlow)** *(on-going)* — A modern restaurant management platform built with Next.js & Supabase. Streamlines daily operations  from order processing and table management to inventory tracking and business analytics, all in one intuitive system.
+* **[DineFlow](https://github.com/SatrioHalim/DineFlow)** — A modern restaurant management platform built with Next.js & Supabase. Streamlines daily operations  from order processing and table management to inventory tracking and business analytics, all in one intuitive system.
 
 
 ## 🌐 Socials:
